@@ -37,7 +37,7 @@ STATUSES = [
 ]
 
 # lavalink server ( thanks kasawa! )
-LAVALINK_HOST = "lava2.kasawa.top"
+LAVALINK_HOST = "lava.kasawa.top"
 LAVALINK_PORT = 443
 LAVALINK_PASSWORD = "youshallnotpass"
 LAVALINK_SECURE = True 
