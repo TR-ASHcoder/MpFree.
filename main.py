@@ -37,10 +37,10 @@ STATUSES = [
 ]
 
 # lavalink server ( thanks kasawa! )
-LAVALINK_HOST = "lava2.kasawa.pro"
-LAVALINK_PORT = 2334
+LAVALINK_HOST = "lava2.kasawa.top"
+LAVALINK_PORT = 443
 LAVALINK_PASSWORD = "youshallnotpass"
-LAVALINK_SECURE = False 
+LAVALINK_SECURE = True 
 
 # leave VC after this many minutes alone or with no music
 IDLE_LEAVE_MINUTES = 10
@@ -522,6 +522,11 @@ async def resume(interaction: discord.Interaction):
     await interaction.followup.send(embed=em)
 
 
+
+
+
+
+
 @bot.tree.command(name="stop", description="Stop playback and clear the queue")
 async def stop(interaction: discord.Interaction):
     await interaction.response.defer()
@@ -537,6 +542,13 @@ async def stop(interaction: discord.Interaction):
         value="use `/play` and a song of ur choice to start it up again",
     )
     await interaction.followup.send(embed=em)
+
+
+
+
+
+
+
 
 
 @bot.tree.command(name="disconnect", description="Make the bot leave the voice channel")
